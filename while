@@ -1,0 +1,6 @@
+a = int(input("input a number for a loop: "))
+i = 0
+while(i<a):
+    print("i love you")
+    i +=1
+    
